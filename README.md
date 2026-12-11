@@ -1,6 +1,5 @@
 <div align="center">
-  <h1><img src="docs/assets/gcag-logo.png" width="84" align="middle" alt="GCAG mascot, an orange robot holding a pair of scissors">&nbsp; Compress Your Neighbors</h1>
-  <p><strong>Cross-Entity Knowledge Repair for Cultural Image Composition</strong></p>
+  <h1><img src="docs/assets/gcag-title.svg" width="760" alt="GCAG: Cross-Entity Knowledge Repair for Cultural Image Composition"></h1>
   <p>
     <a href="#framework">Framework</a> ·
     <a href="#method">Method</a> ·
