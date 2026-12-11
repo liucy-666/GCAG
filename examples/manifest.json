@@ -1,0 +1,5 @@
+{
+  "prompts": [
+    {"p_id": "P0001", "sid": "tabletop_example", "group": "demo", "scene_path": "examples/scenes/tabletop.json"}
+  ]
+}

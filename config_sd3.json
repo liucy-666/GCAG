@@ -1,0 +1,51 @@
+{
+  "version": "gcag-group75-v1",
+  "generation_enabled": true,
+  "seeds": [
+    201
+  ],
+  "steps": 28,
+  "resolution": 1024,
+  "guidance": 4.5,
+  "max_sequence_length": 512,
+  "capture_steps": [
+    7,
+    14,
+    21,
+    28
+  ],
+  "k": 1,
+  "model_dir": "models/stable-diffusion-3.5-large",
+  "model_type": "sd3",
+  "device": "cuda",
+  "gpu": 0,
+  "fast_attn": true,
+  "evaluator": {
+    "key_env": "GENLSDA_VLM_KEY",
+    "timeout_seconds": 600,
+    "transport_retries": 2,
+    "url_env": "GENLSDA_VLM_URL",
+    "model_env": "GENLSDA_VLM_MODEL"
+  },
+  "gca": {
+    "budget": 4,
+    "use_attention": true,
+    "embedding": {
+      "model": "models/all-MiniLM-L6-v2",
+      "revision": null,
+      "local_files_only": true,
+      "max_length": 256
+    },
+    "protection": "participants+identity"
+  },
+  "segmentation": {
+    "sam_model": "models/sam-vit-base",
+    "grounding_model": "models/grounding-dino-tiny",
+    "device": "cpu",
+    "local_files_only": true,
+    "detection_threshold": 0.3,
+    "text_threshold": 0.25,
+    "mask_threshold": 0.5
+  },
+  "protocol_revision": "llm-semantic-sam-v4-group75"
+}

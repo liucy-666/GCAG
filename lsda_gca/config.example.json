@@ -1,0 +1,51 @@
+{
+  "version": "gcag-group75-v1",
+  "generation_enabled": false,
+  "seeds": [
+    201
+  ],
+  "steps": 28,
+  "resolution": 1024,
+  "guidance": 4.5,
+  "max_sequence_length": 512,
+  "capture_steps": [
+    7,
+    14,
+    21,
+    28
+  ],
+  "capture_verified_for_generation": false,
+  "k": 1,
+  "length_gate": "t5_only",
+  "clip_truncation_allowed": true,
+  "t5_truncation_allowed": false,
+  "model_dir": "/path/to/sd3.5-large",
+  "evaluator": {
+    "url_env": "GENLSDA_VLM_URL",
+    "model_env": "GENLSDA_VLM_MODEL",
+    "key_env": "GENLSDA_VLM_KEY",
+    "timeout_seconds": 90,
+    "transport_retries": 0
+  },
+  "gca": {
+    "budget": 4,
+    "use_attention": true,
+    "embedding": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "fa97f6e7cb1a59073dff9e9d8ba1c7c1591cc08d",
+      "local_files_only": true
+    },
+    "protection": "participants+identity"
+  },
+  "protocol_revision": "llm-semantic-sam-v4-group75",
+  "model_type": "sd3",
+  "segmentation": {
+    "sam_model": "facebook/sam-vit-base",
+    "grounding_model": "IDEA-Research/grounding-dino-tiny",
+    "device": "cpu",
+    "local_files_only": true,
+    "detection_threshold": 0.3,
+    "text_threshold": 0.25,
+    "mask_threshold": 0.5
+  }
+}

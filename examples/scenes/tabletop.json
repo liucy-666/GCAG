@@ -1,0 +1,24 @@
+{
+  "version": "lsda-gca-scene-v1",
+  "id": "tabletop_example",
+  "scene": "A ceramic bowl and a woven basket on a low wooden table.",
+  "entities": [
+    {"id": "bowl", "name": "ceramic bowl", "placement": "on the left"},
+    {"id": "basket", "name": "woven basket", "placement": "on the right"}
+  ],
+  "groups": [
+    {"id": "tabletop", "members": ["bowl", "basket"]}
+  ],
+  "segments": [
+    {"id": "bowl_pattern", "entity_id": "bowl", "text": "Blue flowers decorate the rim", "dimensions": ["pattern"]},
+    {"id": "basket_material", "entity_id": "basket", "text": "Strips of pale bamboo form a tight diagonal weave", "dimensions": ["material"]}
+  ],
+  "relations": [
+    {"id": "arrangement", "members": ["bowl", "basket"], "text": "The bowl sits to the left of the basket."}
+  ],
+  "questions": [
+    {"id": "bowl_presence", "entity_ids": ["bowl"], "question": "Is there a ceramic bowl?", "dimension": "presence", "expected": "yes", "required": true},
+    {"id": "basket_presence", "entity_ids": ["basket"], "question": "Is there a woven basket?", "dimension": "presence", "expected": "yes", "required": true},
+    {"id": "bowl_pattern_visible", "entity_ids": ["bowl"], "question": "Does the rim have blue flowers?", "dimension": "pattern", "expected": "yes", "required": true, "depends": ["bowl_presence"], "segment_ids": ["bowl_pattern"]}
+  ]
+}
